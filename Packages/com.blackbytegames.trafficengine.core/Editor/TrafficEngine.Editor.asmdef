@@ -1,0 +1,19 @@
+{
+    "name": "TrafficEngine.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:2083982322db81d4ca7354fbbe0754be",
+        "GUID:e785373a24154a842881a5045ca15f6a"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

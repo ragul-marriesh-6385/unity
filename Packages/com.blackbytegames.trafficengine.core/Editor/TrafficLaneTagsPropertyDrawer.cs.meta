@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 65e4f36191a2453488575521b59b2082
+AssetOrigin:
+  serializedVersion: 1
+  productId: 316096
+  packageName: Traffic Engine - Core
+  packageVersion: 1.0
+  assetPath: Packages/com.blackbytegames.trafficengine.core/Editor/TrafficLaneTagsPropertyDrawer.cs
+  uploadId: 875948

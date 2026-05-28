@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 5dbfef5af0efcf6468b2b35643a84090
+AssetOrigin:
+  serializedVersion: 1
+  productId: 316096
+  packageName: Traffic Engine - Core
+  packageVersion: 1.0
+  assetPath: Packages/com.blackbytegames.trafficengine.core/Runtime/Lane Graph/TrafficLaneGraphComponents.cs
+  uploadId: 875948
